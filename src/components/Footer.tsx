@@ -1,3 +1,5 @@
+import Image from "next/image";
+
 const DESKTOP_SITEMAP = [
   "Case Studies",
   "Services",
@@ -75,7 +77,7 @@ export function Footer() {
             aria-label="Back to top"
             className="w-[60px] h-[78px] shrink-0 flex items-center justify-center hover:opacity-80 transition-opacity"
           >
-            <img
+            <Image
               src="/assets/arrow-up-desktop.svg"
               alt=""
               width={78}
@@ -88,7 +90,7 @@ export function Footer() {
         <div className="mt-[84px] border-b border-[#E0E0E0]/30" />
 
         <div className="my-[60px] flex justify-center">
-          <img
+          <Image
             src="/assets/footer-logo-desktop.svg"
             alt="Wemark"
             width={876}
@@ -104,7 +106,7 @@ export function Footer() {
           </div>
 
           <div className="flex items-center gap-[15px] opacity-50">
-            <img
+            <Image
               src="/assets/globe-desktop.svg"
               alt=""
               width={24}
@@ -159,7 +161,7 @@ export function Footer() {
         </div>
 
         <div className="mt-[52px] flex items-center gap-3 font-medium text-[14px] leading-[24px] uppercase">
-          <img
+          <Image
             src="/assets/globe-mobile.svg"
             alt=""
             width={22}
@@ -174,7 +176,7 @@ export function Footer() {
         <div className="mt-[20px] border-b border-[#E0E0E0]/30" />
 
         <div className="mt-[38px] flex justify-center">
-          <img
+          <Image
             src="/assets/footer-logo-mobile.svg"
             alt="Wemark"
             width={289}
@@ -191,7 +193,7 @@ export function Footer() {
           >
             <span>Back to top</span>
             <span className="w-[12px] h-[14px] inline-flex items-center justify-center">
-              <img
+              <Image
                 src="/assets/arrow-up-mobile.svg"
                 alt=""
                 width={14}

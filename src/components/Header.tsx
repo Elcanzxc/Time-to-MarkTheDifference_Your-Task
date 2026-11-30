@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useEffect, useState } from "react";
 
 const NAV_ITEMS = [
@@ -45,11 +46,12 @@ export function Header() {
     <header className="absolute top-0 left-0 right-0 z-30">
       <div className="hidden lg:flex items-center justify-between max-w-[1440px] mx-auto px-[60px] pt-[42px]">
         <div className="w-[122px] h-[20px] shrink-0 flex items-center">
-          <img
+          <Image
             src="/assets/logo.svg"
             alt="Wemark"
             width={120}
             height={19}
+            priority
             className="block w-auto h-auto max-w-full"
           />
         </div>
@@ -74,11 +76,12 @@ export function Header() {
       </div>
 
       <div className="flex lg:hidden items-center justify-between px-[20px] pt-[14px]">
-        <img
+        <Image
           src="/assets/logo-mobile.png"
           alt="Wemark"
           width={102}
           height={58}
+          priority
           className="block w-[102px] h-[58px] object-cover shrink-0"
         />
 
@@ -102,7 +105,7 @@ export function Header() {
         >
           <div>
             <div className="flex items-center justify-between">
-              <img
+              <Image
                 src="/assets/logo-mobile.png"
                 alt="Wemark"
                 width={102}
